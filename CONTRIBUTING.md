@@ -3,7 +3,7 @@
 Inkhand is a static site — no build step, no dependencies to install.
 
 ```bash
-git clone https://github.com/clankclankclankclank/inkhand
+git clone https://github.com/harumasa/inkhand
 cd inkhand
 python3 -m http.server 8000   # or any static server
 ```

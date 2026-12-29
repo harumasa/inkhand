@@ -8,11 +8,11 @@
 
 18 handwriting fonts · 5 pen types · 7 paper styles · scan & phone-photo looks · build a font from your own handwriting · PNG / PDF export
 
-<a href="https://clankclankclankclank.github.io/inkhand/"><img src="docs/badges/live-demo.svg" alt="Live demo"></a> <a href="https://clankclankclankclank.github.io/inkhand/"><img src="docs/badges/pages.svg" alt="GitHub Pages"></a> <a href="LICENSE"><img src="docs/badges/license.svg" alt="MIT license"></a>
+<a href="https://harumasa.github.io/inkhand/"><img src="docs/badges/live-demo.svg" alt="Live demo"></a> <a href="https://harumasa.github.io/inkhand/"><img src="docs/badges/pages.svg" alt="GitHub Pages"></a> <a href="LICENSE"><img src="docs/badges/license.svg" alt="MIT license"></a>
 
 <img src="docs/badges/html.svg" alt="html"> <img src="docs/badges/css.svg" alt="css"> <img src="docs/badges/js.svg" alt="js"> <img src="docs/badges/canvas.svg" alt="canvas"> <img src="docs/badges/transformers.svg" alt="transformers"> <img src="docs/badges/pdfjs.svg" alt="pdfjs"> <img src="docs/badges/indexeddb.svg" alt="indexeddb"> <img src="docs/badges/nobuild.svg" alt="nobuild">
 
-<a href="https://clankclankclankclank.github.io/inkhand/"><img src="https://skillicons.dev/icons?i=html,css,js,github,githubactions&theme=dark" alt="Tech stack"></a>
+<a href="https://harumasa.github.io/inkhand/"><img src="https://skillicons.dev/icons?i=html,css,js,github,githubactions&theme=dark" alt="Tech stack"></a>
 
 </div>
 
@@ -76,12 +76,12 @@ Preset looks (Personal letter, Journal, Invitation, Neat, Everyday, Rushed, Clas
 
 ## 🏁 Quick start
 
-Use it online: **https://clankclankclankclank.github.io/inkhand/**
+Use it online: **https://harumasa.github.io/inkhand/**
 
 Or run it locally — there is nothing to install:
 
 ```bash
-git clone https://github.com/clankclankclankclank/inkhand
+git clone https://github.com/harumasa/inkhand
 cd inkhand
 python3 -m http.server 8000
 # open http://localhost:8000
